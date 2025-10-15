@@ -1,0 +1,18 @@
+## Interface: 110205
+## Title: FakeID
+## Notes: Prepends your main’s name as a [Name] tag to chat messages from alts.
+## Author: Me
+## Version: 0.3.0
+## SavedVariables: FakeIDDB
+
+## To set your main name:
+## /fakeid set MyMain 
+
+## To enable/disable channels
+## /fakeid channel GUILD on
+## /fakeid channel PARTY on
+## /fakeid channel SAY off
+## /fakeid channel WHISPER on
+## /fakeid channel CHANNEL off (Use channel number)
+
+FakeID.lua
